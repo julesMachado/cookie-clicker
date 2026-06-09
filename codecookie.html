@@ -16,7 +16,7 @@
   <main>
     <h1> Cookie Clicker </h1>
     <p id="count">0 <span>cookies</span></p>
-    <button id="cookie" onclick="click_()"><img src="cookie.png" class="cookie"></button>
+    <button id="cookie" onclick="click_()"><img src="cookie.png" class="cookie"style="width: 300px; height="300px;"></button>
     <p id="hint">Clique !</p>
     <div id="floats"></div>
   </main>
@@ -42,7 +42,6 @@
       <div><b>Usine</b><br/><small>+20/sec — Possédées : <i id="ou">0</i></small></div>
       <button onclick="buy('u')"><span id="cu">2000</span> 🍪</button>
     </div>
-
   <div id="toast"></div>
 <script>
 let cookies = 0, total = 0, cpc = 1, cps = 0;
@@ -97,7 +96,6 @@ update();
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Texte défilant en CSS</title>
 <style>
-
   .marquee-container {
     width: 100%;
     overflow: hidden;         
@@ -107,7 +105,6 @@ update();
     box-sizing: border-box;
     position: relative;
   }
-
   .marquee-text {
     display: inline-block;
     white-space: nowrap;       
@@ -115,7 +112,6 @@ update();
     animation: scroll-left 8s linear infinite;
     font-size: 1.2rem;
   }
-
   @keyframes scroll-left {
     0% {
       transform: translateX(0);
@@ -129,7 +125,7 @@ update();
 <body>
 <div class="marquee-container">
   <div class="marquee-text">
-    le jeu CookieClicker c'est partieeee <marquee>
+    le jeu CookieClicker c'est partie <marquee>
   </div>
 </div>
 </body>
