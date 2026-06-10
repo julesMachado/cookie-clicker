@@ -1,0 +1,126 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik", sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    font-family: sans-serif;
+    background-image: url("background_cookieclicker1.jpg");
+}
+
+aside {
+    width: 210px;
+    flex-shrink: 0;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+#right {
+    width: 260px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#count {
+    font-size: 2rem;
+    margin-bottom: 24px;
+}
+
+#cookie {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.bounce {
+    animation: bounce 0.25s ease-in-out;
+}
+
+.cookie {
+    transition: transform 0.1s;
+}
+
+.cookie:hover {
+    transform: scale(1.08);
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border: 1px solid #888;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card button {
+    padding: 7px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    
+}
+
+.new-button {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 220px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.new-button h2,
+.new-button h3,
+.new-button h1 {
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: left;
+
+}
+
+.new-button img {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
+
+
+
+.float {
+    position: absolute;
+    animation: floatUp .9s ease-out forwards;
+}
+
+@keyframes floatUp {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-70px);
+    }
+}
+
+@keyframes bounce {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}

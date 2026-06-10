@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Cookie Clicker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<aside id="left">
+    <h2>Stats</h2>
+    <p>Total : <b id="total">0</b></p>
+    <p>Par sec : <b id="cps">0</b></p>
+    <p>Par clic : <b id="cpc">1</b></p>
+    <hr>
+</aside>
+
+<main>
+    <h1>Cookie Clicker</h1>
+
+    <p id="count">0 <span>cookies</span></p>
+
+    <button id="cookie" onclick="click_()">
+        <img src="cookie.png" class="cookie" width="300" height="300">
+    </button>
+
+    <p id="hint">Clique !</p>
+
+    <div id="floats"></div>
+</main>
+
+<aside id="right">
+    <h2>Améliorations</h2>
+    <div id="shop"></div>
+    
+</aside>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
