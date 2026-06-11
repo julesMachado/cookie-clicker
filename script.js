@@ -31,6 +31,14 @@ const items = {
         dCpc: 0,
         dCps: 32
     },
+    sahur: {
+        name: "tung tung sahur",
+        desk: "",
+        owned: 0,
+        base: 6700,
+        dCpc: 0,
+        dCps: 67
+    },
 
     mine: {
         name: "Mine",
@@ -40,6 +48,7 @@ const items = {
         dCpc: 0,
         dCps: 64
     }
+
 };
 
 const cost = id =>

@@ -10,6 +10,7 @@ body {
     min-height: 100vh;
     font-family: sans-serif;
     background-image: url("background_cookieclicker1.jpg");
+    scrollbar-color:#bbb #111;
 }
 
 aside {
@@ -81,8 +82,9 @@ main {
     flex-direction: row;
     justify-content: space-between;
     width: 220px;
-    height: 60px;
+    height: 70px;
     margin-bottom: 15px;
+    
 }
 
 .new-button h2,
@@ -91,7 +93,6 @@ main {
     margin-left: 10px;
     margin-right: 10px;
     text-align: left;
-
 }
 
 .new-button img {
@@ -123,4 +124,11 @@ main {
     0%   { transform: scale(1); }
     50%  { transform: scale(0.9); }
     100% { transform: scale(1); }
+}
+
+#shop {
+    display: block;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    height: 500px;
 }
