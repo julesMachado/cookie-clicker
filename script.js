@@ -51,6 +51,48 @@ const items = {
 
 };
 
+function saveGame() {
+    const save = {
+        cookies,
+        total,
+        cpc,
+        cps,
+        items: {}
+    };
+
+    for (const id in items) {
+        save.items[id] = items[id].owned;
+    }
+
+    localStorage.setItem("cookieSave", JSON.stringify(save));
+}
+
+function loadGame() {
+    const save = JSON.parse(localStorage.getItem("cookieSave"));
+
+    if (!save) return;
+
+    cookies = save.cookies || 0;
+    total = save.total || 0;
+
+    for (const id in items) {
+        if (save.items[id] !== undefined) {
+            items[id].owned = save.items[id];
+        }
+    }
+
+    // Пересчёт cps и cpc
+    cpc = 1;
+    cps = 0;
+
+    for (const id in items) {
+        cpc += items[id].dCpc * items[id].owned;
+        cps += items[id].dCps * items[id].owned;
+    }
+
+    update();
+}
+
 const cost = id =>
     Math.ceil(items[id].base * Math.pow(1.15, items[id].owned));
 
@@ -163,5 +205,11 @@ setInterval(() => {
     }
 }, 1000);
 
+
+setInterval(() => {
+    saveGame();
+}, 10000);
+
 createShop();
+loadGame();
 update();
